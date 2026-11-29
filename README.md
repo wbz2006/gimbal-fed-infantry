@@ -1,3 +1,24 @@
+# Gimbal-fed Infantry
+
+本工程作为独立项目维护，目录为 `D:\Users\Download\basic_framework-master\gimbal-fed infantry`。
+
+代码迁移自 `https://github.com/wbz2006/bfw-a.git` 的 `gimbal-fed-infantry` 分支，迁移基线为 `6432edb`，保留此前的 Git 提交历史。当前本地仓库已解除与 `bfw-a` 的远程关联，后续提交在本项目内独立维护。
+
+在本目录执行构建（需将 GNU Make 和 Arm GNU 工具链加入 PATH）：
+
+```powershell
+mingw32-make -j8
+```
+
+固件输出为 `build/basic_framework_ATYPE.elf`、`.hex` 和 `.bin`。使用 VS Code 时，直接打开本工程目录，使用现有构建和调试任务。
+
+新建独立远程仓库后，在本目录执行（将 `<新仓库地址>` 替换为实际地址）：
+
+```powershell
+git remote add origin <新仓库地址>
+git push -u origin gimbal-fed-infantry
+```
+
 ## A板适配说明
 
 本项目是跃鹿 `basic_framework` 对 RoboMaster A 型开发板的适配版本，改进自：
